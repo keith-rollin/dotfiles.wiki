@@ -1,4 +1,3 @@
-# Vim Plugins to Investigate
 *   Lokaltog/powerline -- Deprecated/obsolete, see powerline/powerline
 *   Valloric/YouCompleteMe
 *   Xuyuanp/nerdtree-git-plugin
