@@ -23,6 +23,7 @@
 *   junegunn/fzf.vim -- Reported to be a better version of CtrlP
 *   junegunn/goyo.vim
 *   junegunn/vim-easy-align -- Aligning source code.
+*   k-takata/minpac
 *   kballard/vim-swift -- Supports syntastic
 *   Keith/swift.vim -- Swift syntax highlighting and indenting.
 *   kien/ctrlp.vim
