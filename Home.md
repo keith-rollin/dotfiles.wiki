@@ -1,1 +1,1 @@
-* [vim plugins to investigate](vim-plugins-to-investigate)
+* Vim Plugins to Investigate
