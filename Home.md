@@ -1,2 +1,1 @@
-* Vim Plugins to Investigate
-* (Vim Plugins to Investigate)[Vim Plugins to Investigate]
+* [Vim Plugins to Investigate](https://github.com/keith-rollin/dotfiles/wiki/Vim-Plugins-to-Investigate)
