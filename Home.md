@@ -1,1 +1,1 @@
-* [Vim Plugins to Investigate](./Vim-Plugins-to-Investigate.md)
+* [Vim Plugins to Investigate](Vim-Plugins-to-Investigate)
