@@ -40,6 +40,7 @@
 *   nvim-lua/plenary.nvim
 *   nvim-telescope/telescope.nvim
 *   nvim-treesitter/nvim-treesitter
+*   plastic boy/vim-markdown
 *   powerline/powerline
 *   preservim/nerdtree
 *   puremourning/vimspector
@@ -54,6 +55,7 @@
 *   suan/vim-instant-markdown
 *   tacahiroy/ctrlp-funky -- CtrlP extension that performs function navigation.
 *   tamago324/compe-zsh
+*   tabbed/taskwiki
 *   tmux-plugins/vim-tmux
 *   tomasr/molokai
 *   toyamarinyon/vim-swift
@@ -77,6 +79,7 @@
 *   vim-airline/vim-airline-themes
 *   vim-scripts/DrawIt
 *   vim-utils/vim-man
+*   vimwiki/vimwiki
 *   voldikss/vim-floaterm
 *   w0rp/ale -- Better syntastic
 *   wellle/targets.vim
